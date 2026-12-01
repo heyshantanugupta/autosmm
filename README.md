@@ -170,4 +170,4 @@ components/        the four steps, settings panel and platform marks
 
 ## License
 
-All rights reserved, copyright 2026 Shantanu Gupta. AutoSMM is free to download and use. You may not copy, resell or reverse engineer it. See the LICENSE file.
+Copyright 2026 Shantanu Gupta. All rights reserved. AutoSMM is free to download and use, but it is not open source: you may not copy, modify, redistribute or sell it. See the [LICENSE](LICENSE) file for the full terms.
