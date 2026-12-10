@@ -2,6 +2,13 @@
 
 The newest version is first. Each version here matches a release on the [Releases page](https://github.com/heyshantanugupta/autosmm/releases).
 
+## v1.3.2
+
+- **Settings is now a popup**, and a new What's new window in Settings, Version lists what changed in each version.
+- **A soft glow at the top** rises from behind the tab you are on and changes color with it.
+- **Mail matches the app.** It uses the same fonts, and the technical instructions are gone.
+- **Dark mode:** the welcome banner keeps its soft butter look.
+
 ## v1.3.1
 
 - **Mail is easier to read.** Each message in your inbox shows who sent it and when it arrived, and an open conversation shows the full date and time, the sender's address and a cleaner body. Earlier quoted text is tucked away until you ask for it. The header spacing is tidier too.
