@@ -1,52 +1,19 @@
-AutoSMM License
-
+AutoSMM
 Copyright (c) 2026 Shantanu Gupta. All rights reserved.
 
-AutoSMM is proprietary software. It is free to download and use, but it is not
-open source. The source code in this repository is published so you can read it,
-and reading it does not give you any right to copy, change or redistribute it.
+You may download and use the AutoSMM desktop app for free, for your own
+personal or business use.
 
-1. What you may do
-   You may download the official releases of AutoSMM from this repository and
-   use them, free of charge, for your own personal or business use. This is a
-   non-exclusive, non-transferable, revocable license. The posts and other
-   content you create with AutoSMM belong to you.
+You may not, without written permission from the copyright holder:
+- copy, modify, merge, publish, distribute, sublicense or sell the app,
+  its source code or any part of them;
+- reverse engineer, decompile or disassemble the app, except where the law
+  allows it despite this restriction;
+- offer the app, or a service built from it, to others.
 
-2. What you may not do
-   Without written permission from the copyright holder, you may not:
-   a. copy, republish or redistribute AutoSMM or its source code, in whole or
-      in part, in any form (you may link to the official download page);
-   b. modify AutoSMM, or build derivative works, forks or competing products
-      from it;
-   c. sell, rent, sublicense or host AutoSMM as a service for others;
-   d. reverse engineer it, except where the law allows this despite this clause;
-   e. remove or change the copyright and license notices.
+The app is provided "as is", without warranty of any kind. The copyright
+holder is not liable for any claim or damage arising from its use.
 
-3. Third-party software
-   AutoSMM includes open source components, each under its own license. This
-   license does not change the terms of those components.
-
-4. Your keys and data
-   AutoSMM runs on your computer. You supply your own AI provider key and
-   you are responsible for how you use it and for what you publish. Check
-   every draft before you post it.
-
-5. No warranty
-   AutoSMM is provided "as is", without warranty of any kind, including
-   fitness for a particular purpose and accuracy of generated content.
-
-6. Limit of liability
-   To the fullest extent the law allows, the copyright holder is not liable
-   for any damages arising from the use of, or inability to use, AutoSMM.
-
-7. Ending this license
-   This license ends automatically if you break it. The copyright holder may
-   also end it at any time by notice. When it ends, stop using AutoSMM and
-   delete your copies.
-
-8. Governing law
-   This license is governed by the laws of the State of Arkansas, United
-   States.
-
-For permission to do anything not allowed above, contact the copyright holder
-through https://github.com/heyshantanugupta.
+Versions of AutoSMM published before this license was adopted (v1.2.11 and
+earlier) were released under the MIT License, and copies of those versions
+remain under that license.
