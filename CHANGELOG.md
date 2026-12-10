@@ -2,6 +2,11 @@
 
 The newest version is first. Each version here matches a release on the [Releases page](https://github.com/heyshantanugupta/autosmm/releases).
 
+## v1.3.1
+
+- **Mail is easier to read.** Each message in your inbox shows who sent it and when it arrived, and an open conversation shows the full date and time, the sender's address and a cleaner body. Earlier quoted text is tucked away until you ask for it. The header spacing is tidier too.
+- A refreshed README with new screenshots and the new logo.
+
 ## v1.3.0
 
 - **A friendlier start.** A welcome the first time you open the app, a choice between building your own brand or marketing a product, and the app remembers your name.
