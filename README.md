@@ -6,7 +6,7 @@
 
 **Your Social Media Marketing Solution**
 
-Describe your product once. Get a social media strategy, then ready-to-edit posts for LinkedIn, Instagram, X, Facebook, YouTube, TikTok and Reddit.
+Describe your product or your own brand once. Get a social media strategy, a 30-day plan and ready-to-edit posts for LinkedIn, Instagram, X, Facebook, YouTube, TikTok and Reddit, plus a built-in mailbox for drafting emails.
 
 ![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-12b5a2)
 ![Free to try](https://img.shields.io/badge/free%20to%20try-Gemini%20%7C%20Groq%20%7C%20Ollama-e5407e)
@@ -18,7 +18,7 @@ Describe your product once. Get a social media strategy, then ready-to-edit post
 </div>
 
 > [!IMPORTANT]
-> **It never posts for you.** No auto-posting, no automated connection requests, no automated replies. You edit the draft, copy it, and publish it yourself.
+> **It never posts for you.** No auto-posting, no automated connection requests, no automated replies. You edit the draft, copy it, and publish it yourself. Anything in Mail asks you first.
 
 ## Why AutoSMM
 
@@ -29,16 +29,16 @@ You might be a great developer with a great idea and a great product. But if you
 No Node.js, no terminal and no setup. AutoSMM is a normal desktop app, and everything stays on your own computer, saved work included.
 
 <p align="center">
-  <a href="https://github.com/heyshantanugupta/autosmm/releases/download/v1.2.12/AutoSMM-Setup-1.2.12-windows-x64.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for-Windows-0f8a76?style=for-the-badge"></a>
+  <a href="https://github.com/heyshantanugupta/autosmm/releases/download/v1.3.0/AutoSMM-Setup-1.3.0-windows-x64.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download%20for-Windows-0f8a76?style=for-the-badge"></a>
   &nbsp;
-  <a href="https://github.com/heyshantanugupta/autosmm/releases/download/v1.2.12/AutoSMM-1.2.12-mac-arm64.dmg"><img alt="Download for Mac, Apple chip" src="https://img.shields.io/badge/Download%20for-Mac%20(Apple%20chip)-12b5a2?style=for-the-badge"></a>
+  <a href="https://github.com/heyshantanugupta/autosmm/releases/download/v1.3.0/AutoSMM-1.3.0-mac-arm64.dmg"><img alt="Download for Mac, Apple chip" src="https://img.shields.io/badge/Download%20for-Mac%20(Apple%20chip)-12b5a2?style=for-the-badge"></a>
   &nbsp;
-  <a href="https://github.com/heyshantanugupta/autosmm/releases/download/v1.2.12/AutoSMM-1.2.12-mac-x64.dmg"><img alt="Download for Mac, Intel chip" src="https://img.shields.io/badge/Download%20for-Mac%20(Intel%20chip)-e5407e?style=for-the-badge"></a>
+  <a href="https://github.com/heyshantanugupta/autosmm/releases/download/v1.3.0/AutoSMM-1.3.0-mac-x64.dmg"><img alt="Download for Mac, Intel chip" src="https://img.shields.io/badge/Download%20for-Mac%20(Intel%20chip)-e5407e?style=for-the-badge"></a>
 </p>
 
 Click a button, open the file you downloaded, and follow the prompts. Other options:
 
-- **Windows without installing:** [AutoSMM-Portable-1.2.12-windows-x64.exe](https://github.com/heyshantanugupta/autosmm/releases/download/v1.2.12/AutoSMM-Portable-1.2.12-windows-x64.exe) runs straight from wherever you save it.
+- **Windows without installing:** [AutoSMM-Portable-1.3.0-windows-x64.exe](https://github.com/heyshantanugupta/autosmm/releases/download/v1.3.0/AutoSMM-Portable-1.3.0-windows-x64.exe) runs straight from wherever you save it.
 - **Not sure which Mac you have?** Open the Apple menu and choose About This Mac. If it says "Chip: Apple M1" (or M2, M3 and so on), use Apple chip. If it says "Intel", use Intel.
 - **All versions:** see the [Releases page](https://github.com/heyshantanugupta/autosmm/releases).
 
@@ -60,24 +60,29 @@ Click a button, open the file you downloaded, and follow the prompts. Other opti
 
 ## What it looks like
 
-A quick look, using a made-up habit tracker called Brightloop in demo mode.
+A quick look at the soft pastel design, using a made-up habit tracker called Brightloop in demo mode.
 
 ![Describe your product once](docs/images/brief.png)
 
 ![Write the week in one click](docs/images/write.png)
 
-You also get strategy, a 30-day plan, a reply helper, a results review and projects, in light and dark mode.
+You also get strategy, a 30-day plan, a reply helper, a results review, mail and projects, in light and dark mode.
 
 ## What's new
 
-**v1.2.1**
-- **Update notice** in the desktop app when a newer version is out.
-- **Start from your website** works on more sites, and **Build strategy** now tells you what is missing.
+**v1.3.0**
+- **A friendlier start.** A welcome the first time you open the app. It asks what to call you and whether you are building your own brand or marketing a product, then remembers both. Strategy, plans and drafts follow that choice.
+- **Mail.** Connect your own Gmail, Outlook, Yahoo or iCloud mailbox with an app password. "Learn how" guides walk you through it. Get tailored drafts, keep a contact list, and plan follow-ups. Follow-ups always ask you first.
+- **Emojis in posts** are now your choice, and the draft prompts are tighter and more precise.
+- **A new look:** a soft pastel palette, a top icon bar where the open tab glows in its own color, lightbulb tips, and a new teal logo with a cream chat bubble.
 
-**v1.2.0**
-- **Projects:** a separate brief, plan and drafts for each product, with a menu to switch, rename, duplicate and delete.
-- **Export and import** a project as a file, for backups or another computer.
-- **New teal and green colors**, with a neutral dark grey dark mode.
+**v1.2.x**
+- **Update from inside the app** on Windows, and a clear update notice on Mac, with a Check for updates button in Settings.
+- **Settings tabs** for Model, Projects, UI Scale and Version, plus a UI Scale choice from 80% to 120%.
+- **Brand-aware image prompts**, logo upload, and a stamp tool to put your logo on an image.
+- **Read results from a screenshot** of a post, then confirm before it is added.
+- **Write tab:** write your own post any time, or show your whole 30-day plan.
+- **Projects**, with export and import, and a friendlier brief with Required, Recommended and Optional tags.
 
 **v1.1.0**
 - **Today view** with one next step, and tabs for Plan, Write, Reply and Results.
@@ -110,7 +115,8 @@ Open Settings inside the app and pick a provider. They are grouped by how you us
 2. **Strategy:** positioning, audiences, content themes, platform roles, weekly rhythm, how to measure, risks, and gaps in your brief. Download it as PDF or Word.
 3. **Platform and post types:** each platform has post types that fit its norms. Set a tone, extra rules and a feature to focus on for each batch.
 4. **Drafts:** editable text with a character counter, a fact check that re-runs as you type, a tracked link with setup help, and "Post on" buttons that copy the post and open the platform.
-5. **Images:** say yes to an image and get a ready-to-paste prompt, plus buttons that open Gemini or ChatGPT.
+5. **Images:** say yes to an image and get a ready-to-paste prompt that uses your logo and brand, plus buttons that open Gemini or ChatGPT.
+6. **Mail:** connect your own Gmail, Outlook, Yahoo or iCloud mailbox with an app password, then draft replies and personal emails, keep a contact list and plan follow-ups. Nothing is sent without you.
 
 ## Bring your own key
 
@@ -170,4 +176,4 @@ components/        the four steps, settings panel and platform marks
 
 ## License
 
-Copyright 2026 Shantanu Gupta. All rights reserved. AutoSMM is free to download and use, but it is not open source: you may not copy, modify, redistribute or sell it. See the [LICENSE](LICENSE) file for the full terms.
+All rights reserved, copyright 2026 Shantanu Gupta. AutoSMM is free to download and use. You may not copy, resell or reverse engineer it. See the LICENSE file.

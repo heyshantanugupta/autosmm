@@ -2,6 +2,13 @@
 
 The newest version is first. Each version here matches a release on the [Releases page](https://github.com/heyshantanugupta/autosmm/releases).
 
+## v1.3.0
+
+- **A friendlier start.** A welcome the first time you open the app, a choice between building your own brand or marketing a product, and the app remembers your name.
+- **Mail.** Connect your own Gmail, Outlook or Yahoo mailbox, with a Learn how guide, to draft replies and personal emails and keep a contact list.
+- **Emojis in posts** are now your choice, and strategy, plans and drafts follow whether you are a creator or selling a product.
+- A softer pastel look, new fonts, a top navigation bar and lightbulb tips.
+
 ## v1.2.11
 
 - **Check for updates.** The Version tab in Settings has a Check for updates button, so you do not need to close the app. On Windows it can download and install right there.
