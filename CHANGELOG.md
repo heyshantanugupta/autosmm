@@ -2,6 +2,13 @@
 
 The newest version is first. Each version here matches a release on the [Releases page](https://github.com/heyshantanugupta/autosmm/releases).
 
+## v1.3.3
+
+- **Company email in Mail.** Sign in with a Google Workspace or Microsoft 365 account from Mail settings, next to the usual app password for Gmail, Outlook, Yahoo, iCloud and others.
+- **Mail starts on the installed app.** The mail parts were missing from the installer, so Mail said it was not running. Fixed.
+- **Updating AutoSMM no longer disturbs AutoSMM Lite.** The installer only looks for the AutoSMM app itself.
+- **Footer** now links to GitHub only.
+
 ## v1.3.2
 
 - **Settings is now a popup**, and a new What's new window in Settings, Version lists what changed in each version.
